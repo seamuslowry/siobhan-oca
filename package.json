@@ -21,7 +21,7 @@
     "lodash.mapvalues": "^4.6.0",
     "lodash.sortby": "^4.7.0",
     "lodash.startcase": "^4.4.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-swipeable": "^7.0.2",
@@ -29,8 +29,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@eslint-react/eslint-plugin": "^5.30.6",
-    "@next/eslint-plugin-next": "16.4.6",
+    "@eslint-react/eslint-plugin": "^5.30.8",
+    "@next/eslint-plugin-next": "16.5.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/lodash.groupby": "^4.6.9",
     "@types/lodash.kebabcase": "^4.1.9",
@@ -45,7 +45,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-react-hooks": "^7.1.1",
     "postcss": "^8",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.0.0",
     "typescript": "^6",
     "typescript-eslint": "^8.74.0"
